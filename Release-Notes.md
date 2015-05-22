@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.9
+Added missing files.
+
+*Details:*
+
+Added missing files.
+
+
 # v0.0.8
 tk-core is not a subrepo anymore
 
@@ -13,6 +21,8 @@ tk-core is not a subrepo anymore
 
 # v0.0.8
 Placeholder notes.
+
+
 
 
 

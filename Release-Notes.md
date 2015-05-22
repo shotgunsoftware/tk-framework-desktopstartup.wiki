@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.12
+Updated to latest core, v0.16.0RC8.
+
+*Details:*
+
+Updated to latest core, v0.16.0RC8.
+
+
 # v0.0.11
 Shotgun Authentication logging is part of the tk-desktop.log file.
 
@@ -29,6 +37,8 @@ tk-core is not a subrepo anymore
 
 # v0.0.8
 Placeholder notes.
+
+
 
 
 

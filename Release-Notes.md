@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.14
+Location descriptor is not written to the bundle and not the startup_location.ini.
+
+*Details:*
+
+Location descriptor is not written to the bundle and not the startup_location.ini.
+
+
 # v0.0.13
 Location descriptor is not written to the bundle and not the startup_location.ini.
 
@@ -45,6 +53,8 @@ tk-core is not a subrepo anymore
 
 # v0.0.8
 Placeholder notes.
+
+
 
 
 

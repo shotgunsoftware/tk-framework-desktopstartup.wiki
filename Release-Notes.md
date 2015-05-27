@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.0
+Initial release of the framework.
+
+*Details:*
+
+This framework allows to initialize the site configuration and launch the tk-desktop engine.
+
+
 # v0.0.15
 Cleaned up how location.yml gets written to disk.
 
@@ -61,6 +69,8 @@ tk-core is not a subrepo anymore
 
 # v0.0.8
 Placeholder notes.
+
+
 
 
 

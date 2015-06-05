@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.0
+Removes dependency on the Template Project for the site configuration.
+
+*Details:*
+
+This release removes the need to have the Template Project to launch Shotgun Desktop. It is backwards compatible with existing site configurations. New site configurations will however be configured using a Pipeline Configuration not associated to a Shotgun project.
+*Note*: Due to the recent permissions changes on Shotgun, if you wish to keep using the Template Project configuration with artists users, you will need to assign them to the Template Project.
+
+
 # v0.1.1
 Better backward compatibility with script based authentication.
 
@@ -78,6 +87,8 @@ tk-core is not a subrepo anymore
 
 # v0.0.8
 Placeholder notes.
+
+
 
 
 

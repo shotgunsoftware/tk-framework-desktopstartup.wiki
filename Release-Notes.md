@@ -3,13 +3,19 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v0.2.1
-Integrated version v0.16.7 of core.
+# v1.2.0
+Supports Shotgun Desktop migration away from the Template Project.
 
 *Details:*
 
-This core release introduced bugfixes in the Login dialog.
+This release allows the Shotgun Desktop to update a site configuration so that it doesn't depend on the Template Project anymore. In order to migrate away from the Template Project,  type ```tank migrate_desktop``` (introduced in [core v0.16.8](https://github.com/shotgunsoftware/tk-core/wiki/Release-Notes#v0168)) to remove Shotgun Desktop dependency on the Template Project. Then, all users who launch the Shotgun Desktop will migrate their local site configuration automatically. If the site configuration was shared on the network, then the migration will already have been taken care of by the ```migrate_desktop```command.
 
+# v0.2.1
+This releases adds Two-Factor authentication support.
+
+*Details:*
+
+Two-Factor authentication needs to be activated on your site first.
 
 # v0.2.0
 Removes dependency on the Template Project for the site configuration.
@@ -26,7 +32,7 @@ Better backward compatibility with script based authentication.
 *Details:*
 
 - The app now runs as a script user whenever possible.
--Bundles core v0.16.3
+- Bundles core v0.16.3
 
 
 # v0.1.0

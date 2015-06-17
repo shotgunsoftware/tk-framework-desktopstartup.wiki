@@ -6,9 +6,6 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.2.0
 Supports Shotgun Desktop migration away from the Template Project.
 
-# v1.2.0
-Supports Shotgun Desktop migration away from the Template Project.
-
 *Details:*
 
 This release allows the Shotgun Desktop to update a site configuration so that it doesn't depend on the Template Project anymore. In order to migrate away from the Template Project,  type ```tank migrate_desktop``` (introduced in [core v0.16.8](https://github.com/shotgunsoftware/tk-core/wiki/Release-Notes#v0168)) to remove Shotgun Desktop dependency on the Template Project. Then, all users who launch the Shotgun Desktop will migrate their local site configuration automatically. If the site configuration was shared on the network, then the migration will already have been taken care of by the ```migrate_desktop```command.

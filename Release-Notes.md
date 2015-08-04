@@ -4,6 +4,13 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.2.1
+Fixes an issue with old versions of the desktop engine and the newer Shotgun Desktop application (v1.1+).
+
+The new Shotgun Desktop application (v1.1+) and the new login based authentication module are not supported by the old desktop engine. This new version of the startup logic validates that the right version of the engine is found. 
+
+This issue can only be encountered when the site configuration is locked to a pre-2.0.0 version of the tk-desktop engine and is not upgraded after installing the Shotgun Desktop application v1.1+. Users of the Shotgun Desktop who are running in auto-update mode will never encounter this issue.
+
+# v1.2.1
 Supports Shotgun Desktop migration away from the Template Project.
 
 *Details:*

@@ -4,6 +4,9 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.2.2
+Fixes an issue with old versions of the desktop engine and the newer Shotgun Desktop application.
+
+# v1.2.2
 Fixes an issue with old versions of the desktop engine and the newer Shotgun Desktop application (v1.1+).
 
 The new Shotgun Desktop application (v1.1+) and the new login based authentication module are not supported by the old desktop engine. This new version of the startup logic validates that the right version of the engine is found. 
@@ -48,4 +51,6 @@ Initial release of the framework.
 *Details:*
 
 This framework allows to initialize the site configuration and launch the tk-desktop engine.
+
+
 

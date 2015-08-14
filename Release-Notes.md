@@ -3,8 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.4
+Fixes issues with the Shotgun Desktop and proxy servers.
+
 # v1.2.3
 Fixes an issue with old versions of the desktop engine and the newer Shotgun Desktop application (v1.1+).
+
+*Details:*
 
 The new Shotgun Desktop application (v1.1+) and the new login based authentication module are not supported by the old desktop engine. This new version of the startup logic validates that the right version of the engine is found. 
 

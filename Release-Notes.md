@@ -3,6 +3,10 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.0.1
+
+Adds support for answering websocket queries from the Shotgun web interface.
+
 # v1.2.4
 Fixes issues with the Shotgun Desktop and proxy servers.
 

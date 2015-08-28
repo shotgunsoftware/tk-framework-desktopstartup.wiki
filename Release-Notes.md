@@ -3,8 +3,10 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v1.3.0.1
+# v1.3.1
+Update the startup to continue even if there was an error during websocket startup.
 
+# v1.3.0.1
 Adds support for answering websocket queries from the Shotgun web interface.
 
 # v1.2.4

@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.2
+Updated to launch commands from the websocket server in a cleaner environment.
+
+*Details:*
+
+This fixes the issue where applications like Maya or Nuke that were launched from Toolkit would
+report errors about the wrong path to the pipeline configuration being used.
+
 # v1.3.1
 Update the startup to continue even if there was an error during websocket startup.
 

@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.4
+Fixes an issue on Windows with paths that are too long in the roaming directory.
+
 # v1.3.3
 Fixes issues with the Shotgun Desktop and proxy servers.
 

@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.13
+Enhanced tray-based workflow for people not using Toolkit.
+
+*Details:*
+
+The Shotgun Desktop now always starts by running in the tray if there is no currently logged in user. Tray messages inform the user that the browser integration is running in the background and the user can sign in at anytime by clicking on the Shotgun icon.
+
 # v1.3.12
 Fixes TK_SITE_CONFIG_ROOT behavior.
 

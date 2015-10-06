@@ -1,5 +1,3 @@
-## Shotgun Desktop startup logic documentation
-
 Here you will find everything you need to know about the Shotgun Desktop startup sequence.
 
 > Note that this framework is not meant to be imported and used into your apps. Therefore, we reserve the right to make any changes in the interface of the framework.

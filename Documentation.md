@@ -4,7 +4,7 @@ Here you will find everything you need to know to configure the Shotgun Desktop'
 
 > Note that this framework is not meant to be imported and used into your apps. Therefore, we reserve the right to make any changes in the interface of the framework.
 
-### Configuringuration
+### Configuration
 
 The `config.ini` file allows to tweak login behaviour as well as how the browser integration is configured. This is entirely optional and in most cases you shouldn't need to edit this.
 

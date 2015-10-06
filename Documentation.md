@@ -1,10 +1,10 @@
-Here you will find everything you need to know about the Shotgun Desktop startup sequence.
+This document covers how the Shotgun Desktop startup sequence can be configured.
 
-> Note that this framework is not meant to be imported and used into your apps. Therefore, we reserve the right to make any changes in the interface of the framework.
+> This is an internal Toolkit framework and therefore the interface it implements is subject to change. We advise that you do not use this framework in your projects.
 
 ### Configuration
 
-The `config.ini` file allows to tweak login behaviour as well as how the browser integration is configured. This is entirely optional and in most cases you shouldn't need to edit this.
+The `config.ini` file allows you to tweak login behaviour as well as how the browser integration is configured. This is entirely optional and in most cases you shouldn't need to edit this.
 
 Here's a `config.ini` sample with documentation about what each setting means.
 
@@ -33,24 +33,12 @@ whitelist: *.shotgunstudio.com
 The file is searched for in multiple locations  and in the following order:
 
 1. Inside the user folder
-2. An environment variable named `SGTK_DESKTOP_CONFIG_LOCATION`
+    - Windows: ```%APPDATA$\Shotgun\desktop\config\config.ini```
+    - MacOSX: ```~/Library/Caches/Shotgun/desktop/config/config.ini```
+    - Linux: ```~/.shotgun/desktop/config/config.ini```
+2. An environment variable named `SGTK_DESKTOP_CONFIG_LOCATION` that points to the `config.ini` file.
+    - For example, on Windows you would set the following: `set SGTK_DESKTOP_CONFIG_LOCATION=C:\path\to\the\config.ini`
 
-If you wish to store your configuration in the user directory, here's the location for each supported platform:
+Note that you can also save the `config.ini` file inside in application directory, but this location is deprecated and you should use the two others means described above. Specifically on MacOS, adding a file inside the installation directory invalidates the package's signature, which will result in a prompt from the firewall when the Shotgun Desktop launches since MacOS can't certify that the package hasn't been altered by a malicious program.
 
-```
-Windows: %APPDATA$\Shotgun\desktop\config\config.ini
-MacOSX: ~/Library/Caches/Shotgun/desktop/config/config.ini
-Linux: ~/.shotgun/desktop/config/config.ini
-```
-
-If you wish to store your configuration file somewhere else on your computer or on your network, you can set the `SGTK_DESKTOP_CONFIG_LOCATION` environment variable and then launch the Shotgun Desktop.
-
-Note that you can also store the `config.ini` file inside in installation directory, but that this location is deprecated and you should use the two others means described above. Specifically on MacOS, adding a file inside the installation directory invalidates the package's signature, which will result in a prompt from the firewall when the Shotgun Desktop launches since MacOS can't certify that the package hasn't been altered by a malicious program.
-
-If you still wish to put your configuration file in the user directory, here's the location for each supported platform (assuming the Shotgun Desktop has been installed at the default location):
-
-```
-Windows: C:\Program Files\Shotgun\config.ini
-MacOSX: /Applications/Shotgun.app/Content/Resources/config.ini
-Linux: /opt/Shotgun/config.ini
-```
+If you still wish to put your configuration file in the application directory, the file must be inside `Content/Resources` on MacOSX and next to the `Shotgun` executable on Windows and Linux.

@@ -19,7 +19,7 @@ MacOSX: ~/Library/Caches/Shotgun/desktop/config/config.ini
 Linux: .shotgun/desktop/config/config.ini
 ```
 
-This avoids having to update the installation directory. You can also use an environment variable, `SGTK_DESKTOP_CONFIG_LOCATION` to point to a `config.ini` file anywhere on your computer or your network. The Shotgun Desktop will evaluate these in the following order
+This avoids having to update the installation directory. You can also use an environment variable, `SGTK_DESKTOP_CONFIG_LOCATION` to point to a `config.ini` file anywhere on your computer or your network. The Shotgun Desktop will evaluate these in the following order:
 
 1. Look in the user directory.
 2. Look if the environment variable exists.

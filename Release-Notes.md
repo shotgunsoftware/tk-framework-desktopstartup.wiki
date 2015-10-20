@@ -3,8 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.17 (not released yet)
+Various bugfixes.
+
+*Details*:
+
+- Better handling of errors when generating certificates.
+- Better handling of errors when connecting to the app store to download the update to the Desktop Startup framework.
+
 # v1.3.16
-**2015-Oct-09**
 
 Change tray icon to fit in OSX Dark mode.
 

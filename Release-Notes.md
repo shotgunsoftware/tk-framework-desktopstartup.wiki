@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.19
+Logging actions from the browser integration in a secure way.
+
+*Details:*
+
+### Debug option
+The browser integration had a flag named `debug` which has been renamed to `low_level_debug`. The [documentation for this flag](https://github.com/shotgunsoftware/tk-framework-desktopstartup/blob/5f52a961e8e1e8c95a765ee08d766d7ea289d571/config.ini.example#L48-L53) has been updated to make it clear that Twisted might log sensitive information like passwords and such to disk. Therefore, it shouldn't be used in a production environment.
+
+### Logging command line parameters
+Command line parameters are no longer logged to disk when an application fails. This is done in order to avoid logging sensitive information.
+
 # v1.3.18
 Fixes an issue where hitting Command-Q on MacOSX on the login screen makes the app unresponsive.
 

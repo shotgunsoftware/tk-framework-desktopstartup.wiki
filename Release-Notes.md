@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.20
+Better support for network paths in the file dialog.
+
+*Details:*
+
+For MacOS, we've added a link to the `/Volumes` folder in the dialog's sidebar so mounted shares can be accessed.
+For all platforms, you can now edit the box at the top of the dialog to specify any path, including UNC paths on Windows.
+
 # v1.3.19
 Logging actions from the browser integration in a secure way.
 

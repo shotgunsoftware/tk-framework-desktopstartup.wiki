@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.22
+**2015-Dec-16**
+
+An expired session on startup is now considered as not logged in.
+
 # v1.3.21
 Having `TANK_PRESERVE_YAML` set does not prevent the Desktop from upgrading anymore.
 
@@ -141,6 +146,8 @@ Initial release of the framework.
 *Details:*
 
 This framework allows to initialize the site configuration and launch the tk-desktop engine.
+
+
 
 
 

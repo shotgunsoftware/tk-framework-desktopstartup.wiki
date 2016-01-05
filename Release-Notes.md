@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.23
+**2016-Jan-05**
+
+Startup does not log proxy settings anymore.
+
+*Details:*
+
+Due to security concerns, the framework is not logging out the proxy settings anymore during startup.
+
+
 # v1.3.22
 **2015-Dec-16**
 
@@ -146,6 +156,8 @@ Initial release of the framework.
 *Details:*
 
 This framework allows to initialize the site configuration and launch the tk-desktop engine.
+
+
 
 
 

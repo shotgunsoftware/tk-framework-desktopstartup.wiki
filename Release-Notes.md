@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.27
+**2016-Mar-28**
+
+handle Toolkit App Store connection timeout exception
+
+*Details:*
+
+Better handling for when the Shotgun API connection times out while connecting to the Toolkit App Store.
+
+
 # v1.3.26
 **2016-Feb-29**
 
@@ -171,6 +181,8 @@ Initial release of the framework.
 *Details:*
 
 This framework allows to initialize the site configuration and launch the tk-desktop engine.
+
+
 
 
 

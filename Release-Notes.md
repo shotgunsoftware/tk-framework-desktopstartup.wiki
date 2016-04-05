@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.29
+**2016-Apr-5**
+
+App Store specific proxy setting.
+
+*Details:*
+
+Following [release v0.17.14](https://github.com/shotgunsoftware/tk-core/wiki/Release-Notes#v01714) of core, this integrates App Store specific proxy setting for the Shotgun Desktop. It also adds a new setting called `app_store_http_proxy` to `config.ini`. This setting is used when creating the site configuration to instruct the new configuration how to connect to the App Store.
+
+
 # v1.3.28
 **2016-Mar-30**
 
@@ -191,7 +201,6 @@ Initial release of the framework.
 *Details:*
 
 This framework allows to initialize the site configuration and launch the tk-desktop engine.
-
 
 
 

@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.30
+**2016-Apr-18**
+
+Fixed error reporting when the Shotgun Desktop failed at configuring Toolkit.
+
 # v1.3.29
 **2016-Apr-5**
 
@@ -201,6 +206,8 @@ Initial release of the framework.
 *Details:*
 
 This framework allows to initialize the site configuration and launch the tk-desktop engine.
+
+
 
 
 

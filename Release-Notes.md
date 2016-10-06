@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.39
+**2016-Oct-06**
+
+Fixes a crashing bug in Linux on startup when the `~/.pki/nssdb` folder doesn't exist or that location has no database.
+
 # v1.3.38
 **2016-Sep-14**
 

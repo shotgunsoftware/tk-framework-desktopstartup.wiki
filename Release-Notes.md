@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.43
+**2017-Apr-26**
+
+This release fixes a certificate issue with Chrome 58+ on all platforms.
+
+*Details:*
+
+Please visit our [support page](https://support.shotgunsoftware.com/hc/en-us/articles/114094536273) to learn more about this issue and how to update your Shotgun Desktop installation.
+
 # v1.3.42
 **2017-Apr-20**
 

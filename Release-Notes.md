@@ -4,11 +4,6 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.4.3
-**2017-May-17**
-
-Updated to use core v0.18.78
-
-# v1.4.2
 **2017-May-16**
 
 Adds support for Shotgun Integrations.

@@ -4,9 +4,13 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.4.6
-**2017-May-24**
+**2017-May-31**
 
-Adds support for [Shotgun Integrations](https://support.shotgunsoftware.com/hc/en-us/articles/115000157773).
+This release introduces support for Shotgun Integrations.
+
+*Details*:
+
+[Click here](https://support.shotgunsoftware.com/hc/en-us/articles/115000157773) to learn more about Shotgun Integrations.
 
 # v1.3.44
 **2017-May-08**

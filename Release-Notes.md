@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.4.6
 **2017-May-24**
 
-Adds support for [Shotgun Integrations](https://support.shotgunsoftware.com/hc/en-us/articles/115000068574#Getting%20Started%20with%20Shotgun%20Desktop).
+Adds support for [Shotgun Integrations](https://support.shotgunsoftware.com/hc/en-us/articles/115000157773).
 
 # v1.3.44
 **2017-May-08**

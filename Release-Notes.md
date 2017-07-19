@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.10
+**2017-Jul-19**
+
+Fixes the naming of cached configurations when they are built from a pipeline configuration in Shotgun.
+
 # v1.4.9
 **2017-June-5**
 
@@ -278,6 +283,8 @@ Initial release of the framework.
 *Details:*
 
 This framework allows to initialize the site configuration and launch the tk-desktop engine.
+
+
 
 
 

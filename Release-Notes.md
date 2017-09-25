@@ -8,6 +8,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 Better URL filtering and cleanup on login screen.
 
+# v1.4.16
+**2017-Sep-25**
+
+Better URL filtering and cleanup on login screen.
+
 # v1.4.14
 **2017-Jul-26**
 
@@ -298,6 +303,8 @@ Initial release of the framework.
 *Details:*
 
 This framework allows to initialize the site configuration and launch the tk-desktop engine.
+
+
 
 
 

@@ -3,11 +3,6 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v1.8.3
-**2018-Mar-20**
-
-Zipped configurations will now pull their core from the zip file, if included.
-
 # v1.8.2
 **2018-Mar-13**
 

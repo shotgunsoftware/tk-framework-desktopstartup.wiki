@@ -8,11 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Git terminals will not be displayed on Windows when cloning repositories unless authentication is required on startup.
 
-# v1.9.2
-**2018-Nov-07**
-
-Git terminals will not be displayed on Windows when cloning repositories unless authentication is required on startup.
-
 *Details:*
 
 Note that this only applies to the startup of the Shotgun Desktop itself when displaying the splash screen. If you have taken over your site configuring or projects, make sure you've updated the core to `v0.18.159` or you might still get some Git terminals.

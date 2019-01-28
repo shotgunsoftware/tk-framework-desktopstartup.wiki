@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.10.0
-**2019-Jan-29**
+**2019-Jan-28**
 
 Adds support for the Shotgun Unified Login Flow.
 

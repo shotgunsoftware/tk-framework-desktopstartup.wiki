@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.10.1
 **2019-Feb-25**
 
-Integrates the newer version of the Toolkit core, v0.18.164.
+Update to the certificates distributed with the Python API.
 
 # v1.10.0
 **2019-Jan-28**

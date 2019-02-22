@@ -4,10 +4,9 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.10.1
-**2019-Jan-29**
+**2019-Feb-25**
 
 Integrates the newer version of the Toolkit core, v0.18.164.
-
 
 # v1.10.0
 **2019-Jan-28**

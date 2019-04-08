@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.10.2
+**2019-Apr-08**
+
+Adds support for github_release descriptor.
+
 # v1.10.1
 **2019-Feb-25**
 
@@ -389,7 +394,6 @@ Initial release of the framework.
 *Details:*
 
 This framework allows to initialize the site configuration and launch the tk-desktop engine.
-
 
 
 

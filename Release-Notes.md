@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.10.4
-**2019-June-04**
+**2019-Jun-04**
 
 Moves to tk-core v0.18.167 to address Okta SSO issues.
 

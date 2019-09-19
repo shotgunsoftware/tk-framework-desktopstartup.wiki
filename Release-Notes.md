@@ -8,7 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Moves to tk-core v0.18.168 to address NTLM related SSO issues.
 
-
 # v1.10.4
 **2019-Jun-04**
 

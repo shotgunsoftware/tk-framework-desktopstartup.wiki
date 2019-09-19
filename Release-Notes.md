@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.10.5
+**2019-Sep-19**
+
+Moves to tk-core v0.18.168 to address NTLM related SSO issues.
+
+
 # v1.10.4
 **2019-Jun-04**
 

@@ -3,8 +3,10 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v1.11.0-rc1
-Preliminary build of the framework for the Python 3 version of the Shotgun Desktop.
+# v1.11.0
+**2020-Jun-1**
+
+Adds Python 3 support.
 
 # v1.10.5
 **2019-Sep-19**

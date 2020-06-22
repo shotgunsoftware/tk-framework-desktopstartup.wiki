@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.10.6
 **2020-Jun-22**
 
-Fixes an issue where users might be prompted several times for their credentials with certain SSO vendors.
+Fixes an issue where users might be prompted several times for their credentials with certain SSO solutions.
 
 # v1.10.5
 **2019-Sep-19**

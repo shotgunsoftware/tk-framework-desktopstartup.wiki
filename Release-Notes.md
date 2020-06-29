@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.11.0
-**2020-Jun-30*
+**2020-Jun-30**
 
 Adds Python 3 support.
 

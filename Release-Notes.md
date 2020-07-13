@@ -10,7 +10,7 @@ Adds Python 3 support and fixes an authentication issue
 
 *Details*:
 
-Fixes an issue with the Okta Sign In Widget 4.2.0 which prevented an users from logging into Toolkit.
+Fixes an issue with the Okta Sign In Widget 4.2.0 which prevented users from logging into Shotgun Desktop.
 
 # v1.10.6
 **2020-Jun-22**

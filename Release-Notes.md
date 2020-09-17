@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.12.0
+**2020-Sep-21**
+
+Adds support for authentication via SSO when using Python 3 or PySide2.
+
 # v1.11.3
 **2020-Sep-2**
 

@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.12.1
+**2020-Nov-19**
+
+Fixes an issue where Shotgun Desktop would not report that a version of an engine wasn't compatible with Shotgun Desktop 1.6.1 or later.
+
 # v1.12.0
 **2020-Sep-21**
 

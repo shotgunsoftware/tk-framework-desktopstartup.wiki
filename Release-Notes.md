@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.12.2
+**2020-Dec-8**
+
+Switches from using the support email alias to pointing to the support site. Upgrades core to v0.19.18
+
+
 # v1.12.1
 **2020-Nov-19**
 

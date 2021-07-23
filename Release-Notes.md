@@ -6,11 +6,6 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.1.3
 **2021-July-26**
 
-Fixes a regression that prevented users from using Autodesk Identity on some platforms and ShotGrid Desktop version combinations.
-
-# v2.1.2
-**2021-July-19**
-
 Better error reporting when there is an authentication error.
 
 # v2.1.1

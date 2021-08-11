@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.1.4
 **2021-August-11**
 
-Setting the environment variable `SGTK_DESKTOP_SUPPORT_WEB_LOGIN_TRUE` to any value will enable Web login for legacy login/password sites.
+Setting the new environment variable `SGTK_DESKTOP_SUPPORT_WEB_LOGIN_TRUE` to any value will enable Web login for legacy login/password sites.
 
 # v2.1.3
 **2021-July-26**

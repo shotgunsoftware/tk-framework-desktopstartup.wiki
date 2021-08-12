@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.1.5
 **2021-August-12**
 
-Moves to tk-core v0.20.04 to allow SG Desktop to use the login/password dialog instead of the Web login by setting the environment variable  `SGTK_FORCE_STANDARD_LOGIN_DIALOG`.
+Moves to tk-core v0.20.4 to allow SG Desktop to use the login/password dialog instead of the Web login by setting the environment variable  `SGTK_FORCE_STANDARD_LOGIN_DIALOG`.
 
 # v2.1.4
 **2021-August-11**

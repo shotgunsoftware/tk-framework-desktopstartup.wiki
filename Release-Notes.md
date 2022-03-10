@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.1.9
 **2022-March-10**
 
-Upgrades core to v0.20.11 to Improve the Autodesk identity login UX adding new environment variables TK_SHOTGRID_DEFAULT_LOGIN and TK_SHOTGRID_SSO_DOMAIN.
+Upgrades core to v0.20.11 to Improve the Autodesk identity login UX adding new environment variables TK_SHOTGRID_DEFAULT_LOGIN and TK_SHOTGRID_SSO_DOMAIN. Also fixes the issue that occurred when a git_branch descriptor is pointing to a commit different than the last one.
 
 # v2.1.8
 **2021-December-1**

@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.1.9
+**2022-March-10**
+
+Upgrades core to v0.20.11 to Improve the Autodesk identity login UX adding new environment variables TK_SHOTGRID_DEFAULT_LOGIN and TK_SHOTGRID_SSO_DOMAIN.
+
 # v2.1.8
 **2021-December-1**
 

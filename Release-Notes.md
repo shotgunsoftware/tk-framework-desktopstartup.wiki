@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.1.13
+**2023-January-6**
+
+Better error reporting for SG Desktop when Pipeline Configuration entity is disabled, also remove yaml.load warning.
+
 # v2.1.12
 **2022-October-24**
 

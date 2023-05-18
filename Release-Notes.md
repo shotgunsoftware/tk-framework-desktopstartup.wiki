@@ -3,8 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.1.16
+**2023-May-18**
+
+Bumps certifi from 2020.06.20 to 2022.12.7
+Bumps tk-core to v0.20.18
+
 # v2.1.15
 **2023-January-13**
+Remove 'SGTK_CONFIG_LOCK_VERSION'.
 Updates embedded core version to v0.20.16.
 
 # v2.1.14

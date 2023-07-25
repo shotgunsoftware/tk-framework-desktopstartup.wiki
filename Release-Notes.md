@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.1.19
 **2023-July-24**
 
-Bump tk-core to v0.20.21
+Bump tk-core to v0.20.20
 
 # v2.1.18
 **2023-Jul-03**

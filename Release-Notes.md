@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.1.24
+**2023-Sep-20**
+
+Bump tk-core to v0.20.25 and introduces a check to prevent the startup logic from being upgraded to the latest available version in the event that SG Desktop is running on Python2.
+
 # v2.1.23
 **2023-Sep-13**
 

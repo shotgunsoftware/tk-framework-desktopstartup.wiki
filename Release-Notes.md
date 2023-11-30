@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.1.26
+**2023-Nov-29**
+
+Bumps tk-core to v0.20.28.
+
 # v2.1.25
 **2023-Nov-22**
 

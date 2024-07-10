@@ -3,10 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.0
+**2024-Jul-10**
+
+Bumps tk-core to v0.21.6 which removes PySide1 and Qt4.
+
 # v2.2.2
 **2024-Jun-19**
 
 Bumps tk-core to v0.21.5
+
 
 # v2.2.1
 **2024-Apr-22**

@@ -1,3 +1,5 @@
+For the latest releases, please go [GitHub releases page](https://github.com/shotgunsoftware/tk-framework-desktopstartup/releases). We keep this page for historical reasons.
+
 Welcome to the release notes for this Framework. Below you will find an overview of all the 
 changes we did for each release. We try to be as detailed as possible and include all 
 bugs we have fixed, features we have added and things that may have changed. If you have
